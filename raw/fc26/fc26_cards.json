@@ -1,769 +1,874 @@
 [
-     {
-        "card_name": "Futties",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Futties.png",
-        "card_text_color": "#FEFFDA",
-        "card_playstyle_color": "#6D1128",
-        "isIcon": true
-    },
-     {
-        "card_name": "Futties Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Futties%20Icon.png",
-        "card_text_color": "#594D2C",
-        "card_playstyle_color": "#DBDBDB",
-        "isIcon": true
-    },
-     {
-        "card_name": "Futties Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Futties%20Hero.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#D4237E",
-        "isIcon": true
-    },
-     {
-        "card_name": "Summer Stars",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Summer%20Stars.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#8647E4",
-        "isIcon": true
-    },
-     {
-        "card_name": "Phenoms Red",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Phenoms%20Red.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#4F0F1A",
-        "isIcon": true
-    },
-     {
-        "card_name": "Glory Hunters",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Glory%20Hunters.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#7A0207",
-        "isIcon": true
-    },
-     {
-        "card_name": "Phenoms",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Phenoms.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#2E2360",
-        "isIcon": true
-    },
-     {
-        "card_name": "Journey of Nations",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Journey%20of%20Nations.png",
-        "card_text_color": "#000000",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-     {
-        "card_name": "Path to Glory",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Path%20to%20Glory.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#480D2E",
-        "isIcon": true
-    },
-     {
-        "card_name": "Greats of the Game Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Greats%20of%20the%20Game%20Icon.png",
-        "card_text_color": "#594D2C",
-        "card_playstyle_color": "#DBDBDB",
-        "isIcon": true
-    },
-     {
-        "card_name": "Greats of the Game Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Greats%20of%20the%20Game%20Hero.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#4096BC",
-        "isIcon": true
-    },
-     {
-        "card_name": "Festival of Football Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Festival%20of%20Football%20Icon.png",
-        "card_text_color": "#594D2C",
-        "card_playstyle_color": "#DBDBDB",
-        "isIcon": true
-    },
-     {
-        "card_name": "National Pride Red",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/National%20Pride%20Red.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#A3010C",
-        "isIcon": true
-    },
-     {
-        "card_name": "National Pride",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/National%20Pride.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#AB6FE2",
-        "isIcon": true
-    },
-     {
-        "card_name": "TOTS",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS.png",
-        "card_text_color": "#DFCF9A",
-        "card_playstyle_color": "#194D74",
-        "isIcon": true
-    },
-      {
-        "card_name": "TOTS Champions",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS%20Champions.png",
-        "card_text_color": "#DFCF9A",
-        "card_playstyle_color": "#980000",
-        "isIcon": true
-    },
-     {
-        "card_name": "TOTS Highlights",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS%20Highlights.png",
-        "card_text_color": "#DFCF9A",
-        "card_playstyle_color": "#320F41",
-        "isIcon": true
-    },
-     {
-        "card_name": "TOTS Honourable",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS%20Honourable.png",
-        "card_text_color": "#FFFFFF",
-        "card_playstyle_color": "#0A669E",
-        "isIcon": true
-    },
-      {
-        "card_name": "TOTS Evo",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS%20Evo.png",
-        "card_text_color": "#DFCF9A",
-        "card_playstyle_color": "#0E1E72",
-        "isIcon": true
-    },
-     {
-        "card_name": "Trophy Titans Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Trophy%20Titans%20Icon.png",
-        "card_text_color": "#DFCF9A",
-        "card_playstyle_color": "#080808",
-        "isIcon": true
-    },
-     {
-        "card_name": "Trophy Titans Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Trophy%20Titans%20Hero.png",
-        "card_text_color": "#DFCF9A",
-        "card_playstyle_color": "#080808",
-        "isIcon": true
-    },
-     {
-        "card_name": "Trophy Titans Evo",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Trophy%20Titans%20Evo.png",
-        "card_text_color": "#DFCF9A",
-        "card_playstyle_color": "#080808",
-        "isIcon": true
-    },
-     {
-        "card_name": "Answer the Call",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Answer%20the%20Call.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#463B93",
-        "isIcon": true
-    },
-     {
-        "card_name": "FC Pro Leagues",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FC%20Pro%20Leagues.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#192544",
-        "isIcon": true
-    },
-     {
-        "card_name": "FUT Birthday",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Birthday.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#E755E0",
-        "isIcon": true
-    },
-     {
-        "card_name": "FUT Birthday Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Birthday%20Hero.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#E755E0",
-        "isIcon": true
-    },
-     {
-        "card_name": "FUT Birthday Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Birthday%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-     {
-        "card_name": "FUT Birthday Evo",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Birthday%20Evo.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#E755E0",
-        "isIcon": true
-    },
-     {
-        "card_name": "Fantasy",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Fantasy.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#463B93",
-        "isIcon": true
-    },
-     {
-        "card_name": "Fantasy Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Fantasy%20Hero.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#463B93",
-        "isIcon": true
-    },
-     {
-        "card_name": "Captains Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Captains%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-     
-     {
-        "card_name": "Knockout Royalty",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Knockout%20Royalty.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#934B3C",
-        "isIcon": true
-    },
-     {
-        "card_name": "Knockout Royalty Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Knockout%20Royalty%20Hero.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#462A87",
-        "isIcon": true
-    },
-     {
-        "card_name": "Knockout Royalty Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Knockout%20Royalty%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-     {
-        "card_name": "Future Stars",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars.png",
-        "card_text_color": "#CCFBFF",
-        "card_playstyle_color": "#4E418E",
-        "isIcon": true
-    },
-     
-     {
-        "card_name": "Future Stars Evo",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars%20Evo.png",
-        "card_text_color": "#CCFBFF",
-        "card_playstyle_color": "#4E418E",
-        "isIcon": true
-    },
-     
-     {
-        "card_name": "Future Stars Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-     {
-        "card_name": "Future Stars Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars%20Hero.png",
-        "card_text_color": "#CCFBFF",
-        "card_playstyle_color": "#4E418E",
-        "isIcon": true
-    },
-     
-     {
-        "card_name": "Future Stars Academy Evo",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars%20Academy%20Evo.png",
-        "card_text_color": "#CCFBFF",
-        "card_playstyle_color": "#4E418E",
-        "isIcon": true
-    },
-     
-     {
-        "card_name": "FC Pro Open Champion",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FC%20Pro%20Open%20Champion.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-     {
-        "card_name": "Icon Swaps",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Icon%20Swaps.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-     {
-        "card_name": "TOTY",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY.png",
-        "card_text_color": "#F5DB9B",
-        "card_playstyle_color": "#031244",
-        "isIcon": true
-    },
-     {
-        "card_name": "TOTY Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-     {
-        "card_name": "TOTY Honourable Mention",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY%20Honourable%20Mention.png",
-        "card_text_color": "#FFFFFF",
-        "card_playstyle_color": "#031244",
-        "isIcon": true
-    },
-     {
-        "card_name": "TOTY Evo",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY%20Evo.png",
-        "card_text_color": "#FFFFFF",
-        "card_playstyle_color": "#031244",
-        "isIcon": true
-    },
-     {
-        "card_name": "TOTY HM Heroes",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY%20HM%20Heroes.png",
-        "card_text_color": "#FFFFFF",
-        "card_playstyle_color": "#031244",
-        "isIcon": true
-    },
-    {
-        "card_name": "Time Warp",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Time%20Warp.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#3F115E",
-        "isIcon": true
-    },
-    {
-        "card_name": "Time Warp Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Time%20Warp%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },{
-        "card_name": "Winter Wildcards",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards.png",
-        "card_text_color": "#FFEFBE",
-        "card_playstyle_color": "#307962",
-        "isIcon": true
-    },
-    {
-        "card_name": "Winter Wildcards Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards%20Hero.png",
-        "card_text_color": "#FFEFBE",
-        "card_playstyle_color": "#307962",
-        "isIcon": true
-    },
-    {
-        "card_name": "Winter Wildcard Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcard%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-    {
-        "card_name": "Winter Wildcards Icon SBC",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-    {
-        "card_name": "Winter Wildcards SBC",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards%20SBC.png",
-        "card_text_color": "#FFEFBE",
-        "card_playstyle_color": "#821919",
-        "isIcon": true
-    },
-    {
-        "card_name": "Winter Wildcards Hero SBC",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards%20Hero%20SBC.png",
-        "card_text_color": "#FFEFBE",
-        "card_playstyle_color": "#821919",
-        "isIcon": true
-    },
-    {
-        "card_name": "Unbreakables",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Unbreakables.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#6E2751",
-        "isIcon": true
-    },
-    {
-        "card_name": "Unbreakables Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Unbreakables%20Hero.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#6E2751",
-        "isIcon": true
-    },
-    {
-        "card_name": "Unbreakables Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Unbreakables%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-    {
-        "card_name": "Joga Bonito",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Joga%20Bonito.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#014748",
-        "isIcon": true
-    },
-    {
-        "card_name": "Joga Bonito Hero",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Joga%20Bonito%20Hero.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#014748",
-        "isIcon": true
-    },
-    {
-        "card_name": "Thunderstruck",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Thunderstruck.png",
-        "card_text_color": "#dfcf9a",
-        "card_playstyle_color": "#080808",
-        "isIcon": true
-    },
-    {
-        "card_name": "Thunderstruck Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Thunderstruck%20Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": true
-    },
-    {
-        "card_name": "FC Pro",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FC%20Pro.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#9d46cf",
-        "isIcon": true
-    },
-    {
-        "card_name": "Live Event",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Live%20Event.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#0e3d36",
-        "isIcon": true
-    },
-    {
-        "card_name": "Festival of Football Captains",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Football%20Captains.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#d4346a",
-        "isIcon": true
-    },
-    {
-        "card_name": "Star Performer",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Star%20Performer.png",
-        "card_text_color": "#fff2bd",
-        "card_playstyle_color": "#974b05",
-        "isIcon": true
-    },
-    {
-        "card_name": "UEL Primetime",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UEL%20Primetime.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#552303",
-        "isIcon": true
-    },
-    {
-        "card_name": "UECL Primetime",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UECL%20Primetime.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#001f03",
-        "isIcon": true
-    },
-    {
-        "card_name": "UCL Primetime",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UCL%20Primetime.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#02249c",
-        "isIcon": true
-    },
-    {
-        "card_name": "UCL Primetime Heroes",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UCL%20Primetime%20Heroes.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#02249c",
-        "isIcon": true
-    },
-    {
-        "card_name": "End of Era",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/End%20of%20Era.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#191452",
-        "isIcon": true
-    },
-    {
-        "card_name": "Season Ladder Excellence",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Season%20Ladder%20Excellence.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#22073a",
-        "isIcon": true
-    },
-    {
-        "card_name": "Ultimate Scream",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Ultimate%20Scream.png",
-        "card_text_color": "#fff1d7",
-        "card_playstyle_color": "#000000",
-        "isIcon": true
-    },
-    {
-        "card_name": "Ultimate Scream Heroes",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Ultimate%20Scream%20Heroes.png",
-        "card_text_color": "#f3f9ff",
-        "card_playstyle_color": "#000000",
-        "isIcon": true
-    },
-    {
-        "card_name": "Cornerstone",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Cornerstone.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#ce6b1d",
-        "isIcon": true
-    },
-    {
-        "card_name": "Ratings Reload",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Ratings%20Reload.png",
-        "card_text_color": "#fff1df",
-        "card_playstyle_color": "#463011",
-        "isIcon": true
-    },
-    {
-        "card_name": "FUT Champions",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Champions.png",
-        "card_text_color": "#ebd1a6",
-        "card_playstyle_color": "#490c0c",
-        "isIcon": true
-    },
-    {
-        "card_name": "Bundesliga POTM",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Bundesliga%20POTM.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#93020e",
-        "isIcon": true
-    },
-    {
-        "card_name": "Premier League POTM",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Premier%20League%20POTM.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#3d195b",
-        "isIcon": true
-    },
-    {
-        "card_name": "Ligue 1 POTM",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Ligue%201%20POTM.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#262626",
-        "isIcon": true
-    },
-    {
-        "card_name": "Serie A POTM",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Serie%20A%20POTM.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#171d88",
-        "isIcon": true
-    },
-    {
-        "card_name": "LaLiga POTM",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/LaLiga%20POTM.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#36394a",
-        "isIcon": true
-    },
-    {
-        "card_name": "UCL RTTK",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UCL%20RTTK.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#001f03",
-        "isIcon": true
-    },
-    {
-        "card_name": "UEL RTTK",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UEL%20RTTK.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#02249c",
-        "isIcon": true
-    },
-    {
-        "card_name": "UEL RTTF",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UEL%20RTTF.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#552303",
-        "isIcon": true
-    },
-     {
-        "card_name": "UECL RTTK",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/ECL%20RTTK.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#001f03",
-        "isIcon": true
-    },
-    {
-        "card_name": "UECL RTTF",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UECL%20RTTF.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#001f03",
-        "isIcon": true
-    },
-    {
-        "card_name": "World Tour",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/World%20Tour.png",
-        "card_text_color": "#fef7b9",
-        "card_playstyle_color": "#1d5f07",
-        "isIcon": false
-    },
-    {
-        "card_name": "World Tour Silver",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/World%20Tour%20Silver.png",
-        "card_text_color": "#fcfffa",
-        "card_playstyle_color": "#807f7f",
-        "isIcon": false
-    },
-    {
-        "card_name": "Icon",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Icon.png",
-        "card_text_color": "#594d2c",
-        "card_playstyle_color": "#dbdbdb",
-        "isIcon": false
-    },
-    {
-        "card_name": "TOTW",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTW.png",
-        "card_text_color": "#f6db7b",
-        "card_playstyle_color": "#0f0d0d",
-        "isIcon": true
-    },
-    {
-        "card_name": "Prime Heroes Plus",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Prime%20Heroes%20Plus.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#cba87b",
-        "isIcon": true
-    },
-    {
-        "card_name": "Prime Heroes",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Prime%20Heroes.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#cba87b",
-        "isIcon": true
-    },
-    {
-        "card_name": "FUT Heroes",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Heroes.png",
-        "card_text_color": "#ffd44f",
-        "card_playstyle_color": "#493881",
-        "isIcon": true
-    },
-    {
-        "card_name": "Evo Upgrade",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Evo%20Upgrade.png",
-        "card_text_color": "#ecc97d",
-        "card_playstyle_color": "#011624",
-        "isIcon": true
-    },
-    {
-        "card_name": "Evo",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Evo.png",
-        "card_text_color": "#b9f62f",
-        "card_playstyle_color": "#033435",
-        "isIcon": true
-    },
-    {
-        "card_name": "Moments",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Moments.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#265c41",
-        "isIcon": false
-    },
-    {
-        "card_name": "Squad Foundations",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Squad%20Foundations.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#196e63",
-        "isIcon": false
-    },
-    {
-        "card_name": "Special Concept",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Special%20Concept.png",
-        "card_text_color": "#d2e2f6",
-        "card_playstyle_color": "#4b5e78",
-        "isIcon": false
-    },
-    {
-        "card_name": "Rare Concept",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Rare%20Concept.png",
-        "card_text_color": "#d2e2f6",
-        "card_playstyle_color": "#4b5e78",
-        "isIcon": false
-    },
-    {
-        "card_name": "Common Concept",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Common%20Concept.png",
-        "card_text_color": "#d2e2f6",
-        "card_playstyle_color": "#4b5e78",
-        "isIcon": false
-    },
-    {
-        "card_name": "FUT Showdown",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Showdown.png",
-        "card_text_color": "#f2f2f2",
-        "card_playstyle_color": "#333433",
-        "isIcon": true
-    },
-    {
-        "card_name": "FUT Showdown Boost",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Showdown%20Boost.png",
-        "card_text_color": "#c9f44c",
-        "card_playstyle_color": "#333433",
-        "isIcon": true
-    },
-    {
-        "card_name": "Flashback SBC",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Flashback%20SBC.png",
-        "card_text_color": "#ffffff",
-        "card_playstyle_color": "#2d187f",
-        "isIcon": true
-    },
-    {
-        "card_name": "Rare Gold",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Rare%20Gold.png",
-        "card_text_color": "#40351d",
-        "card_playstyle_color": "#e1b866",
-        "isIcon": false
-    },
-    {
-        "card_name": "Rare Silver",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Rare%20Silver.png",
-        "card_text_color": "#2c2c2c",
-        "card_playstyle_color": "#bcbec1",
-        "isIcon": false
-    },
-    {
-        "card_name": "Rare Bronze",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Rare%20Bronze.png",
-        "card_text_color": "#3e281c",
-        "card_playstyle_color": "#fdad8a",
-        "isIcon": false
-    },
-    {
-        "card_name": "Common Gold",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Common%20Gold.png",
-        "card_text_color": "#40351d",
-        "card_playstyle_color": "#e1b866",
-        "isIcon": false
-    },
-    {
-        "card_name": "Common Silver",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Common%20Silver.png",
-        "card_text_color": "#2c2c2c",
-        "card_playstyle_color": "#bcbec1",
-        "isIcon": false
-    },
-    {
-        "card_name": "Common Bronze",
-        "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Common%20Bronze.png",
-        "card_text_color": "#3e281c",
-        "card_playstyle_color": "#fdad8a",
-        "isIcon": false
-    }
+  {
+    "card_name": "Futties",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Futties.webp",
+    "card_text_color": "#FEFFDA",
+    "card_playstyle_color": "#6D1128",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Futties.webp"
+  },
+  {
+    "card_name": "Futties Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Futties%20Icon.webp",
+    "card_text_color": "#594D2C",
+    "card_playstyle_color": "#DBDBDB",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Futties%20Icon.webp"
+  },
+  {
+    "card_name": "Futties Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Futties%20Hero.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#D4237E",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Futties%20Hero.webp"
+  },
+  {
+    "card_name": "Summer Stars",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Summer%20Stars.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#8647E4",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Summer%20Stars.webp"
+  },
+  {
+    "card_name": "Phenoms Red",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Phenoms%20Red.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#4F0F1A",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Phenoms%20Red.webp"
+  },
+  {
+    "card_name": "Glory Hunters",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Glory%20Hunters.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#7A0207",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Glory%20Hunters.webp"
+  },
+  {
+    "card_name": "Phenoms",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Phenoms.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#2E2360",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Phenoms.webp"
+  },
+  {
+    "card_name": "Journey of Nations",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Journey%20of%20Nations.webp",
+    "card_text_color": "#000000",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Journey%20of%20Nations.webp"
+  },
+  {
+    "card_name": "Path to Glory",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Path%20to%20Glory.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#480D2E",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Path%20to%20Glory.webp"
+  },
+  {
+    "card_name": "Greats of the Game Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Greats%20of%20the%20Game%20Icon.webp",
+    "card_text_color": "#594D2C",
+    "card_playstyle_color": "#DBDBDB",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Greats%20of%20the%20Game%20Icon.webp"
+  },
+  {
+    "card_name": "Greats of the Game Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Greats%20of%20the%20Game%20Hero.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#4096BC",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Greats%20of%20the%20Game%20Hero.webp"
+  },
+  {
+    "card_name": "Festival of Football Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Festival%20of%20Football%20Icon.webp",
+    "card_text_color": "#594D2C",
+    "card_playstyle_color": "#DBDBDB",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Festival%20of%20Football%20Icon.webp"
+  },
+  {
+    "card_name": "National Pride Red",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/National%20Pride%20Red.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#A3010C",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/National%20Pride%20Red.webp"
+  },
+  {
+    "card_name": "National Pride",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/National%20Pride.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#AB6FE2",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/National%20Pride.webp"
+  },
+  {
+    "card_name": "TOTS",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS.webp",
+    "card_text_color": "#DFCF9A",
+    "card_playstyle_color": "#194D74",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTS.webp"
+  },
+  {
+    "card_name": "TOTS Champions",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS%20Champions.webp",
+    "card_text_color": "#DFCF9A",
+    "card_playstyle_color": "#980000",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTS%20Champions.webp"
+  },
+  {
+    "card_name": "TOTS Highlights",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS%20Highlights.webp",
+    "card_text_color": "#DFCF9A",
+    "card_playstyle_color": "#320F41",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTS%20Highlights.webp"
+  },
+  {
+    "card_name": "TOTS Honourable",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS%20Honourable.webp",
+    "card_text_color": "#FFFFFF",
+    "card_playstyle_color": "#0A669E",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTS%20Honourable.webp"
+  },
+  {
+    "card_name": "TOTS Evo",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTS%20Evo.webp",
+    "card_text_color": "#DFCF9A",
+    "card_playstyle_color": "#0E1E72",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTS%20Evo.webp"
+  },
+  {
+    "card_name": "Trophy Titans Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Trophy%20Titans%20Icon.webp",
+    "card_text_color": "#DFCF9A",
+    "card_playstyle_color": "#080808",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Trophy%20Titans%20Icon.webp"
+  },
+  {
+    "card_name": "Trophy Titans Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Trophy%20Titans%20Hero.webp",
+    "card_text_color": "#DFCF9A",
+    "card_playstyle_color": "#080808",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Trophy%20Titans%20Hero.webp"
+  },
+  {
+    "card_name": "Trophy Titans Evo",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Trophy%20Titans%20Evo.webp",
+    "card_text_color": "#DFCF9A",
+    "card_playstyle_color": "#080808",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Trophy%20Titans%20Evo.webp"
+  },
+  {
+    "card_name": "Answer the Call",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Answer%20the%20Call.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#463B93",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Answer%20the%20Call.webp"
+  },
+  {
+    "card_name": "FC Pro Leagues",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FC%20Pro%20Leagues.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#192544",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FC%20Pro%20Leagues.webp"
+  },
+  {
+    "card_name": "FUT Birthday",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Birthday.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#E755E0",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FUT%20Birthday.webp"
+  },
+  {
+    "card_name": "FUT Birthday Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Birthday%20Hero.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#E755E0",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FUT%20Birthday%20Hero.webp"
+  },
+  {
+    "card_name": "FUT Birthday Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Birthday%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FUT%20Birthday%20Icon.webp"
+  },
+  {
+    "card_name": "FUT Birthday Evo",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Birthday%20Evo.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#E755E0",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FUT%20Birthday%20Evo.webp"
+  },
+  {
+    "card_name": "Fantasy",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Fantasy.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#463B93",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Fantasy.webp"
+  },
+  {
+    "card_name": "Fantasy Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Fantasy%20Hero.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#463B93",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Fantasy%20Hero.webp"
+  },
+  {
+    "card_name": "Captains Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Captains%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Captains%20Icon.webp"
+  },
+  {
+    "card_name": "Knockout Royalty",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Knockout%20Royalty.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#934B3C",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Knockout%20Royalty.webp"
+  },
+  {
+    "card_name": "Knockout Royalty Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Knockout%20Royalty%20Hero.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#462A87",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Knockout%20Royalty%20Hero.webp"
+  },
+  {
+    "card_name": "Knockout Royalty Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Knockout%20Royalty%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Knockout%20Royalty%20Icon.webp"
+  },
+  {
+    "card_name": "Future Stars",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars.webp",
+    "card_text_color": "#CCFBFF",
+    "card_playstyle_color": "#4E418E",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Future%20Stars.webp"
+  },
+  {
+    "card_name": "Future Stars Evo",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars%20Evo.webp",
+    "card_text_color": "#CCFBFF",
+    "card_playstyle_color": "#4E418E",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Future%20Stars%20Evo.webp"
+  },
+  {
+    "card_name": "Future Stars Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Future%20Stars%20Icon.webp"
+  },
+  {
+    "card_name": "Future Stars Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars%20Hero.webp",
+    "card_text_color": "#CCFBFF",
+    "card_playstyle_color": "#4E418E",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Future%20Stars%20Hero.webp"
+  },
+  {
+    "card_name": "Future Stars Academy Evo",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Future%20Stars%20Academy%20Evo.webp",
+    "card_text_color": "#CCFBFF",
+    "card_playstyle_color": "#4E418E",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Future%20Stars%20Academy%20Evo.webp"
+  },
+  {
+    "card_name": "FC Pro Open Champion",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FC%20Pro%20Open%20Champion.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FC%20Pro%20Open%20Champion.webp"
+  },
+  {
+    "card_name": "Icon Swaps",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Icon%20Swaps.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Icon%20Swaps.webp"
+  },
+  {
+    "card_name": "TOTY",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY.webp",
+    "card_text_color": "#F5DB9B",
+    "card_playstyle_color": "#031244",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTY.webp"
+  },
+  {
+    "card_name": "TOTY Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTY%20Icon.webp"
+  },
+  {
+    "card_name": "TOTY Honourable Mention",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY%20Honourable%20Mention.webp",
+    "card_text_color": "#FFFFFF",
+    "card_playstyle_color": "#031244",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTY%20Honourable%20Mention.webp"
+  },
+  {
+    "card_name": "TOTY Evo",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY%20Evo.webp",
+    "card_text_color": "#FFFFFF",
+    "card_playstyle_color": "#031244",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTY%20Evo.webp"
+  },
+  {
+    "card_name": "TOTY HM Heroes",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTY%20HM%20Heroes.webp",
+    "card_text_color": "#FFFFFF",
+    "card_playstyle_color": "#031244",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTY%20HM%20Heroes.webp"
+  },
+  {
+    "card_name": "Time Warp",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Time%20Warp.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#3F115E",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Time%20Warp.webp"
+  },
+  {
+    "card_name": "Time Warp Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Time%20Warp%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Time%20Warp%20Icon.webp"
+  },
+  {
+    "card_name": "Winter Wildcards",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards.webp",
+    "card_text_color": "#FFEFBE",
+    "card_playstyle_color": "#307962",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Winter%20Wildcards.webp"
+  },
+  {
+    "card_name": "Winter Wildcards Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards%20Hero.webp",
+    "card_text_color": "#FFEFBE",
+    "card_playstyle_color": "#307962",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Winter%20Wildcards%20Hero.webp"
+  },
+  {
+    "card_name": "Winter Wildcard Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcard%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Winter%20Wildcard%20Icon.webp"
+  },
+  {
+    "card_name": "Winter Wildcards Icon SBC",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Winter%20Wildcards%20Icon.webp"
+  },
+  {
+    "card_name": "Winter Wildcards SBC",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards%20SBC.webp",
+    "card_text_color": "#FFEFBE",
+    "card_playstyle_color": "#821919",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Winter%20Wildcards%20SBC.webp"
+  },
+  {
+    "card_name": "Winter Wildcards Hero SBC",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Winter%20Wildcards%20Hero%20SBC.webp",
+    "card_text_color": "#FFEFBE",
+    "card_playstyle_color": "#821919",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Winter%20Wildcards%20Hero%20SBC.webp"
+  },
+  {
+    "card_name": "Unbreakables",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Unbreakables.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#6E2751",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Unbreakables.webp"
+  },
+  {
+    "card_name": "Unbreakables Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Unbreakables%20Hero.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#6E2751",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Unbreakables%20Hero.webp"
+  },
+  {
+    "card_name": "Unbreakables Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Unbreakables%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Unbreakables%20Icon.webp"
+  },
+  {
+    "card_name": "Joga Bonito",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Joga%20Bonito.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#014748",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Joga%20Bonito.webp"
+  },
+  {
+    "card_name": "Joga Bonito Hero",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Joga%20Bonito%20Hero.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#014748",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Joga%20Bonito%20Hero.webp"
+  },
+  {
+    "card_name": "Thunderstruck",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Thunderstruck.webp",
+    "card_text_color": "#dfcf9a",
+    "card_playstyle_color": "#080808",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Thunderstruck.webp"
+  },
+  {
+    "card_name": "Thunderstruck Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Thunderstruck%20Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Thunderstruck%20Icon.webp"
+  },
+  {
+    "card_name": "FC Pro",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FC%20Pro.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#9d46cf",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FC%20Pro.webp"
+  },
+  {
+    "card_name": "Live Event",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Live%20Event.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#0e3d36",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Live%20Event.webp"
+  },
+  {
+    "card_name": "Festival of Football Captains",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Football%20Captains.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#d4346a",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Football%20Captains.webp"
+  },
+  {
+    "card_name": "Star Performer",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Star%20Performer.webp",
+    "card_text_color": "#fff2bd",
+    "card_playstyle_color": "#974b05",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Star%20Performer.webp"
+  },
+  {
+    "card_name": "UEL Primetime",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UEL%20Primetime.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#552303",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/UEL%20Primetime.webp"
+  },
+  {
+    "card_name": "UECL Primetime",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UECL%20Primetime.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#001f03",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/UECL%20Primetime.webp"
+  },
+  {
+    "card_name": "UCL Primetime",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UCL%20Primetime.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#02249c",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/UCL%20Primetime.webp"
+  },
+  {
+    "card_name": "UCL Primetime Heroes",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UCL%20Primetime%20Heroes.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#02249c",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/UCL%20Primetime%20Heroes.webp"
+  },
+  {
+    "card_name": "End of Era",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/End%20of%20Era.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#191452",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/End%20of%20Era.webp"
+  },
+  {
+    "card_name": "Season Ladder Excellence",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Season%20Ladder%20Excellence.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#22073a",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Season%20Ladder%20Excellence.webp"
+  },
+  {
+    "card_name": "Ultimate Scream",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Ultimate%20Scream.webp",
+    "card_text_color": "#fff1d7",
+    "card_playstyle_color": "#000000",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Ultimate%20Scream.webp"
+  },
+  {
+    "card_name": "Ultimate Scream Heroes",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Ultimate%20Scream%20Heroes.webp",
+    "card_text_color": "#f3f9ff",
+    "card_playstyle_color": "#000000",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Ultimate%20Scream%20Heroes.webp"
+  },
+  {
+    "card_name": "Cornerstone",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Cornerstone.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#ce6b1d",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Cornerstone.webp"
+  },
+  {
+    "card_name": "Ratings Reload",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Ratings%20Reload.webp",
+    "card_text_color": "#fff1df",
+    "card_playstyle_color": "#463011",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Ratings%20Reload.webp"
+  },
+  {
+    "card_name": "FUT Champions",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Champions.webp",
+    "card_text_color": "#ebd1a6",
+    "card_playstyle_color": "#490c0c",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FUT%20Champions.webp"
+  },
+  {
+    "card_name": "Bundesliga POTM",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Bundesliga%20POTM.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#93020e",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Bundesliga%20POTM.webp"
+  },
+  {
+    "card_name": "Premier League POTM",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Premier%20League%20POTM.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#3d195b",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Premier%20League%20POTM.webp"
+  },
+  {
+    "card_name": "Ligue 1 POTM",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Ligue%201%20POTM.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#262626",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Ligue%201%20POTM.webp"
+  },
+  {
+    "card_name": "Serie A POTM",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Serie%20A%20POTM.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#171d88",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Serie%20A%20POTM.webp"
+  },
+  {
+    "card_name": "LaLiga POTM",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/LaLiga%20POTM.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#36394a",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/LaLiga%20POTM.webp"
+  },
+  {
+    "card_name": "UCL RTTK",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UCL%20RTTK.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#001f03",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/UCL%20RTTK.webp"
+  },
+  {
+    "card_name": "UEL RTTK",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UEL%20RTTK.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#02249c",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/UEL%20RTTK.webp"
+  },
+  {
+    "card_name": "UEL RTTF",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UEL%20RTTF.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#552303",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/UEL%20RTTF.webp"
+  },
+  {
+    "card_name": "UECL RTTK",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/ECL%20RTTK.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#001f03",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/ECL%20RTTK.webp"
+  },
+  {
+    "card_name": "UECL RTTF",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/UECL%20RTTF.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#001f03",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/UECL%20RTTF.webp"
+  },
+  {
+    "card_name": "World Tour",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/World%20Tour.webp",
+    "card_text_color": "#fef7b9",
+    "card_playstyle_color": "#1d5f07",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/World%20Tour.webp"
+  },
+  {
+    "card_name": "World Tour Silver",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/World%20Tour%20Silver.webp",
+    "card_text_color": "#fcfffa",
+    "card_playstyle_color": "#807f7f",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/World%20Tour%20Silver.webp"
+  },
+  {
+    "card_name": "Icon",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Icon.webp",
+    "card_text_color": "#594d2c",
+    "card_playstyle_color": "#dbdbdb",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Icon.webp"
+  },
+  {
+    "card_name": "TOTW",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/TOTW.webp",
+    "card_text_color": "#f6db7b",
+    "card_playstyle_color": "#0f0d0d",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/TOTW.webp"
+  },
+  {
+    "card_name": "Prime Heroes Plus",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Prime%20Heroes%20Plus.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#cba87b",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Prime%20Heroes%20Plus.webp"
+  },
+  {
+    "card_name": "Prime Heroes",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Prime%20Heroes.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#cba87b",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Prime%20Heroes.webp"
+  },
+  {
+    "card_name": "FUT Heroes",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Heroes.webp",
+    "card_text_color": "#ffd44f",
+    "card_playstyle_color": "#493881",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FUT%20Heroes.webp"
+  },
+  {
+    "card_name": "Evo Upgrade",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Evo%20Upgrade.webp",
+    "card_text_color": "#ecc97d",
+    "card_playstyle_color": "#011624",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Evo%20Upgrade.webp"
+  },
+  {
+    "card_name": "Evo",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Evo.webp",
+    "card_text_color": "#b9f62f",
+    "card_playstyle_color": "#033435",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Evo.webp"
+  },
+  {
+    "card_name": "Moments",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Moments.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#265c41",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Moments.webp"
+  },
+  {
+    "card_name": "Squad Foundations",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Squad%20Foundations.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#196e63",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Squad%20Foundations.webp"
+  },
+  {
+    "card_name": "Special Concept",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Special%20Concept.webp",
+    "card_text_color": "#d2e2f6",
+    "card_playstyle_color": "#4b5e78",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Special%20Concept.webp"
+  },
+  {
+    "card_name": "Rare Concept",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Rare%20Concept.webp",
+    "card_text_color": "#d2e2f6",
+    "card_playstyle_color": "#4b5e78",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Rare%20Concept.webp"
+  },
+  {
+    "card_name": "Common Concept",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Common%20Concept.webp",
+    "card_text_color": "#d2e2f6",
+    "card_playstyle_color": "#4b5e78",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Common%20Concept.webp"
+  },
+  {
+    "card_name": "FUT Showdown",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Showdown.webp",
+    "card_text_color": "#f2f2f2",
+    "card_playstyle_color": "#333433",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FUT%20Showdown.webp"
+  },
+  {
+    "card_name": "FUT Showdown Boost",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/FUT%20Showdown%20Boost.webp",
+    "card_text_color": "#c9f44c",
+    "card_playstyle_color": "#333433",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/FUT%20Showdown%20Boost.webp"
+  },
+  {
+    "card_name": "Flashback SBC",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Flashback%20SBC.webp",
+    "card_text_color": "#ffffff",
+    "card_playstyle_color": "#2d187f",
+    "isIcon": true,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Flashback%20SBC.webp"
+  },
+  {
+    "card_name": "Rare Gold",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Rare%20Gold.webp",
+    "card_text_color": "#40351d",
+    "card_playstyle_color": "#e1b866",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Rare%20Gold.webp"
+  },
+  {
+    "card_name": "Rare Silver",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Rare%20Silver.webp",
+    "card_text_color": "#2c2c2c",
+    "card_playstyle_color": "#bcbec1",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Rare%20Silver.webp"
+  },
+  {
+    "card_name": "Rare Bronze",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Rare%20Bronze.webp",
+    "card_text_color": "#3e281c",
+    "card_playstyle_color": "#fdad8a",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Rare%20Bronze.webp"
+  },
+  {
+    "card_name": "Common Gold",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Common%20Gold.webp",
+    "card_text_color": "#40351d",
+    "card_playstyle_color": "#e1b866",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Common%20Gold.webp"
+  },
+  {
+    "card_name": "Common Silver",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Common%20Silver.webp",
+    "card_text_color": "#2c2c2c",
+    "card_playstyle_color": "#bcbec1",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Common%20Silver.webp"
+  },
+  {
+    "card_name": "Common Bronze",
+    "card_image_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/raw/fc26/Common%20Bronze.webp",
+    "card_text_color": "#3e281c",
+    "card_playstyle_color": "#fdad8a",
+    "isIcon": false,
+    "card_thumb_url": "https://raw.githubusercontent.com/fifascoutapp/fifascoutapp.github.io/refs/heads/master/thumbs/raw/fc26/Common%20Bronze.webp"
+  }
 ]
